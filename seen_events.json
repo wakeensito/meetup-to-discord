@@ -38,7 +38,7 @@
     "member_thanked": false,
     "posted_recap": false,
     "reminded_3d": true,
-    "reminded_day_of": false,
+    "reminded_day_of": true,
     "start": "2026-11-17T15:15:00-05:00",
     "title": "AWS GameDay",
     "url": "https://www.meetup.com/aws-sbg-at-florida-international-university/events/317304826/"
